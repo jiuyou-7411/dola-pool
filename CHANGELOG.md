@@ -284,7 +284,7 @@
 - 工作模式继续使用 CloakBrowser 0.6.3；Docker 部署需要浏览器功能时，使用附件中的 CloakBrowser 扩展配置。
 - “视频技能未生效”使用现有异常暂停机制及其配置；完成账号或代理调整后，可在面板恢复调度。
 - Docker 镜像由 GitHub Actions 构建：`ghcr.io/roins-hub/dola-pool:2.8.1`。附件 `install.sh` 与 `dola-pool-docker-2.8.1.zip` 固定为本版本。
-- 使用说明见 [USAGE.md](https://github.com/Roins-hub/dola-pool/blob/v2.8.1/USAGE.md) 与 [API.md](https://github.com/Roins-hub/dola-pool/blob/v2.8.1/API.md)。
+- 使用说明见 [USAGE.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.8.1/USAGE.md) 与 [API.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.8.1/API.md)。
 
 ## 2.8.0 — 2026-11-13
 
@@ -325,7 +325,7 @@
 - 豆包使用 `doubao-` 开头的模型名，Dola 使用原有模型名；两站点分别使用对应登录态、技能及额度规则。
 - 高码率直链沿用 `DOLA_VIDEO_DELIVERY=link`；默认 `download`，保留现有配置。生成交付阶段未取得可访问直链时使用服务器转存。
 - Docker 镜像由 GitHub Actions 构建：`ghcr.io/roins-hub/dola-pool:2.8.0`。附件 `install.sh` 与 `dola-pool-docker-2.8.0.zip` 固定为本版本。
-- 使用说明见 [USAGE.md](https://github.com/Roins-hub/dola-pool/blob/v2.8.0/USAGE.md) 与 [API.md](https://github.com/Roins-hub/dola-pool/blob/v2.8.0/API.md)。
+- 使用说明见 [USAGE.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.8.0/USAGE.md) 与 [API.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.8.0/API.md)。
 
 ## 2.7.13 — 2026-11-12
 
@@ -426,7 +426,7 @@
 - 工作模式需要 CloakBrowser 0.6.3 及浏览器运行环境。Docker 镜像由 GitHub Actions 构建：`ghcr.io/roins-hub/dola-pool:2.7.11`。
 - 附件 `dola-pool-docker-2.7.11.zip` 提供 Docker 部署文件及 CloakBrowser 扩展配置，`install.sh` 默认安装 v2.7.11。
 - 已安装早期 v2.7.11 的部署请重新拉取该版本；源码部署同步标签后重启，Docker 部署重新拉取镜像再重建容器。
-- 详细使用方法见 [USAGE.md](https://github.com/Roins-hub/dola-pool/blob/v2.7.11/USAGE.md) 与 [API.md](https://github.com/Roins-hub/dola-pool/blob/v2.7.11/API.md)。
+- 详细使用方法见 [USAGE.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.7.11/USAGE.md) 与 [API.md](https://github.com/jiuyou-7411/dola-pool/blob/v2.7.11/API.md)。
 
 
 ## 2.7.10 — 2026-11-10
@@ -1207,7 +1207,7 @@ dola 现在按「模型 + 时长」报价扣额度，免费号每日 4 点（202
 
 ## 2.1.8 — 2026-10-14
 
-dola 自 2026-10-12 起**单条视频最长 15 秒**（[issue #4](https://github.com/Roins-hub/dola-pool/issues/4)：官网上 30 秒被要求
+dola 自 2026-10-12 起**单条视频最长 15 秒**（[issue #4](https://github.com/jiuyou-7411/dola-pool/issues/4)：官网上 30 秒被要求
 「生成 15 秒 / 拆两条 15 秒」，选拆两条也直接报错；本服务最后一次原生 30 秒成片是 2026-10-11）。
 
 - **新增 `DOLA_30S_MODE`**：
@@ -1327,7 +1327,7 @@ dola 自 2026-10-12 起**单条视频最长 15 秒**（[issue #4](https://github
 - **一键部署脚本 `deploy/install.sh`**（Ubuntu 20.04+ / Debian 11+）：自动装系统依赖、Node.js（缺失或低于 16 时）、
   Python 虚拟环境与依赖、Chromium；生成 `dola.env`（随机 API Key）；注册 systemd 服务（含 Xvfb）；
   设置 `DOLA_DOMAIN` 时自动配 nginx 反代 + Let's Encrypt 证书。重复执行即升级，保留配置、账号、数据库与视频。
-  支持 `curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo bash`。
+  支持 `curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo bash`。
 - **本地一键启动**：Windows 双击 `start-local.bat`，macOS/Linux 执行 `bash start-local.sh`；
   依赖、pip 缓存、浏览器都放在项目目录内。
 - 新增配置模板 `deploy/dola.env.example`。
