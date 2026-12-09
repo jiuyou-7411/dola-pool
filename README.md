@@ -39,10 +39,10 @@ Ubuntu 20.04+ / Debian 11+，一条命令装好并注册为系统服务：
 
 ```bash
 # 用 IP:8002 访问
-curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo bash
+curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo bash
 
 # 带域名 + 自动 HTTPS（先把域名解析到这台服务器）
-curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo DOLA_DOMAIN=video.example.com bash
+curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo DOLA_DOMAIN=video.example.com bash
 ```
 
 装完会打印面板地址、默认账号 `admin` / `admin123`（请立即修改）和随机生成的 API Key。之后在面板「版本」里一键更新即可。可选参数见 [`deploy/install.sh`](deploy/install.sh) 开头的注释。
@@ -51,8 +51,8 @@ curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/insta
 
 ```bash
 mkdir dola-pool && cd dola-pool
-curl -fsSLO https://raw.githubusercontent.com/Roins-hub/dola-pool/main/docker-compose.yml
-curl -fsSL https://raw.githubusercontent.com/Roins-hub/dola-pool/main/deploy/dola.env.example -o dola.env
+curl -fsSLO https://raw.githubusercontent.com/jiuyou-7411/dola-pool/main/docker-compose.yml
+curl -fsSL https://raw.githubusercontent.com/jiuyou-7411/dola-pool/main/deploy/dola.env.example -o dola.env
 # 编辑 dola.env：至少改 DOLA_ADMIN_KEY、DOLA_PUBLIC_BASE（对外地址，如 http://你的IP:8000）
 docker compose up -d
 ```
@@ -62,7 +62,7 @@ docker compose up -d
 
 ### 本地电脑
 
-下载 [Release](https://github.com/Roins-hub/dola-pool/releases/latest) 源码包解压，然后：
+下载 [Release](https://github.com/jiuyou-7411/dola-pool/releases/latest) 源码包解压，然后：
 - Windows 双击 `start-local.bat`；
 - macOS / Linux 运行 `bash start-local.sh`。
 
@@ -74,7 +74,7 @@ docker compose up -d
 dola.com 要求日本 / 韩国出口，服务器在大陆时必须配代理。静态 / 动态代理的配置与防风控建议见 [`PROXY.md`](PROXY.md)。
 
 ```bash
-git clone https://github.com/Roins-hub/dola-pool.git && cd dola-pool
+git clone https://github.com/jiuyou-7411/dola-pool.git && cd dola-pool
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 patchright install chromium                           # 浏览器兜底路径需要
@@ -157,7 +157,7 @@ curl -X POST https://your-domain/v1/images/edits -H "Authorization: Bearer sk-yo
 - **输出与参考图**：成片 1280×720、24fps、H.265。参考图最多 10 张，不支持参考音频和视频。
 - **2.0 的 15 秒（可选）**：在面板左侧「设置」页打开「2.0 的 15 秒」，立即生效，走 Dola 工作模式，支持参考图。需要 CloakBrowser，Docker 镜像暂不支持；助手可能改写提示词，一单约 6 分钟，出过一条的号当天不再派发。
 - **15 秒**：seedance-2.5 的 15 秒要 12 点，超过免费号每天的额度，会直接拒绝（422）；seedance-2.0-fast 的 15 秒在普通聊天里已下线，只能走上面的工作模式。
-- **30 秒**：由 `DOLA_30S_MODE` 决定。默认 `reject` 直接拒绝。推荐设 `pair`：先原样请求 30 秒，dola 多数会出满，只扣 2 点；只出了半截时，再补一次后半段并本地拼接。只能派给 Cookie 导入的号。详见 [issue #4](https://github.com/Roins-hub/dola-pool/issues/4)。
+- **30 秒**：由 `DOLA_30S_MODE` 决定。默认 `reject` 直接拒绝。推荐设 `pair`：先原样请求 30 秒，dola 多数会出满，只扣 2 点；只出了半截时，再补一次后半段并本地拼接。只能派给 Cookie 导入的号。详见 [issue #4](https://github.com/jiuyou-7411/dola-pool/issues/4)。
 - **2.0 的名字**：`seedance-2.0-fast` 就是网页上的「Seedance 2.0 Fast」，旧名 `seedance-2.0` 仍可用。
 
 ### 豆包号

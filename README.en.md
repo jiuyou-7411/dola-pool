@@ -28,10 +28,10 @@ Ubuntu 20.04+ / Debian 11+. One command installs it and registers a system servi
 
 ```bash
 # Reach it at IP:8002
-curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo bash
+curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo bash
 
 # With a domain and automatic HTTPS (point the domain at this server first)
-curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo DOLA_DOMAIN=video.example.com bash
+curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo DOLA_DOMAIN=video.example.com bash
 ```
 
 When it finishes, the installer prints:
@@ -45,8 +45,8 @@ After that, update from the panel's **Version** button. Optional settings are do
 
 ```bash
 mkdir dola-pool && cd dola-pool
-curl -fsSLO https://raw.githubusercontent.com/Roins-hub/dola-pool/main/docker-compose.yml
-curl -fsSL https://raw.githubusercontent.com/Roins-hub/dola-pool/main/deploy/dola.env.example -o dola.env
+curl -fsSLO https://raw.githubusercontent.com/jiuyou-7411/dola-pool/main/docker-compose.yml
+curl -fsSL https://raw.githubusercontent.com/jiuyou-7411/dola-pool/main/deploy/dola.env.example -o dola.env
 # Edit dola.env: at least DOLA_ADMIN_KEY and DOLA_PUBLIC_BASE (public address, e.g. http://your-ip:8000)
 docker compose up -d
 ```
@@ -56,7 +56,7 @@ docker compose up -d
 
 ### On your own computer
 
-Download the source archive from the [Release](https://github.com/Roins-hub/dola-pool/releases/latest) page and unpack it, then:
+Download the source archive from the [Release](https://github.com/jiuyou-7411/dola-pool/releases/latest) page and unpack it, then:
 - on Windows, double-click `start-local.bat`;
 - on macOS / Linux, run `bash start-local.sh`.
 
@@ -68,7 +68,7 @@ You need Python 3.10+ and Node.js 18+. Outside Japan / Korea you need a proxy, s
 dola.com requires a Japanese or Korean exit IP, so a server in mainland China must use a proxy. For static and rotating proxies and how to avoid rate limits, see [`PROXY.md`](PROXY.md) (Chinese).
 
 ```bash
-git clone https://github.com/Roins-hub/dola-pool.git && cd dola-pool
+git clone https://github.com/jiuyou-7411/dola-pool.git && cd dola-pool
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 patchright install chromium                           # needed by the browser fallback
@@ -155,7 +155,7 @@ Fields, error codes and admin endpoints are in [`API.md`](API.md).
   - `reject` (default): rejected.
   - `pair` (recommended): requests 30 s as is. dola usually delivers the full 30 s for 2 points; when it only delivers half, the second half is generated and stitched locally. Cookie-imported accounts only.
 
-  See [issue #4](https://github.com/Roins-hub/dola-pool/issues/4).
+  See [issue #4](https://github.com/jiuyou-7411/dola-pool/issues/4).
 - **Naming**: `seedance-2.0-fast` is "Seedance 2.0 Fast" on the website; the old name `seedance-2.0` still works.
 
 ### Doubao accounts
