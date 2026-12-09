@@ -3,7 +3,7 @@
 <p align="center">把一组 dola.com / 豆包账号组成号池，对外提供 OpenAI 兼容的视频生成与生图 API</p>
 <p align="center">
   🌐 <b>中文</b> | <a href="README.en.md">English</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Roins-hub/dola-pool/releases/latest">下载最新版</a>
+  &nbsp;·&nbsp; <a href="../../releases/latest">下载最新版</a>
   &nbsp;·&nbsp; <a href="USAGE.md">使用手册</a>
   &nbsp;·&nbsp; <a href="API.md">接口文档</a>
 </p>
@@ -12,7 +12,7 @@
 
 ## Windows 桌面客户端（不想装环境的人用这个）
 
-在 [Releases](https://github.com/Roins-hub/dola-pool/releases/latest) 下载，双击即用，不需要装 Python：
+在 [Releases](../../releases/latest) 下载，双击即用，不需要装 Python：
 
 - **`dola-pool.exe`（便携版）**：单文件，双击自动解压到 `%LOCALAPPDATA%\dola-pool\app`，之后秒开。
 - **`dola-pool-setup.exe`（安装包）**：可选安装路径、桌面快捷方式、开始菜单、控制面板卸载，支持 `/S /DIR=...` 静默安装。

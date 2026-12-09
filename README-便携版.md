@@ -9,7 +9,7 @@
 | `dola-pool.exe`（便携版） | 想放 U 盘 / 不想装东西 | 单文件，双击自动解压到 `%LOCALAPPDATA%\dola-pool\app`，之后秒开 |
 | `dola-pool-setup.exe`（安装包） | 想出现在开始菜单 / 要卸载程序 | 可选安装路径、桌面快捷方式、开始菜单、控制面板卸载 |
 
-两个文件都在 [Releases](https://github.com/Roins-hub/dola-pool/releases/latest) 里下载，不要下 `Source code` 那两个压缩包（那是源码）。
+两个文件都在 [Releases](../../releases/latest) 里下载，不要下 `Source code` 那两个压缩包（那是源码）。
 
 > 程序没有购买代码签名证书，第一次运行 Windows 会弹蓝色的 SmartScreen 提示。
 > 点「更多信息」→「仍要运行」即可。这是正常的，不是病毒。
