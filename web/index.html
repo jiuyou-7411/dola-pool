@@ -470,6 +470,9 @@ details.note-line > div{padding-left:10px;border-left:2px solid var(--border);ma
 .mask.login .login-form input{height:44px;width:100%;padding:0 14px;margin-bottom:16px;font-size:15px}
 .mask.login .login-form input:focus{border-color:#2fb383!important;box-shadow:0 0 0 3px rgba(47,179,131,.22)}
 .mask.login .err{color:#ff8f86;margin:-4px 0 12px}
+.login-tip{display:flex;align-items:center;gap:8px;margin:-2px 0 14px;padding:9px 12px;border-radius:8px;
+  background:rgba(47,179,131,.10);border:1px solid rgba(47,179,131,.26);color:#a8d6c2;font-size:13px;line-height:1.5}
+.login-tip b{color:#5fd6a6;font-weight:600;letter-spacing:.02em}
 .login-submit{height:46px!important;width:100%;margin-top:6px;font-weight:600;font-size:15px;border-radius:8px!important;
   background:#2fb383!important;border-color:#2fb383!important;color:#04140d!important}
 .login-submit:hover{background:#45c897!important;border-color:#45c897!important}
@@ -816,7 +819,8 @@ input[type=checkbox]:active{transform:scale(.88)}
       <h2>登录管理面板</h2>
     </div>
     <label for="loginUser">用户名</label>
-    <input id="loginUser" autocomplete="username" autocapitalize="off" spellcheck="false" oninput="Pool.stir()" onkeydown="if(event.key==='Enter'){event.preventDefault();q('#loginPassword').focus()}">
+    <input id="loginUser" value="admin" autocomplete="username" autocapitalize="off" spellcheck="false" oninput="Pool.stir()" onkeydown="if(event.key==='Enter'){event.preventDefault();q('#loginPassword').focus()}">
+    <p class="login-tip">管理员账号：<b>admin</b></p>
     <label for="loginPassword">密码</label>
     <input id="loginPassword" type="password" autocomplete="current-password" oninput="Pool.stir()">
     <div class="err" id="loginErr" role="alert">用户名或密码错误</div>

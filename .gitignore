@@ -56,3 +56,15 @@ dola.env
 # cred_store.py 的加密密钥（用来解密 accounts/<号>/ 里的 cookie）；泄漏 = 号全丢
 /cred.key
 *.key
+
+# --- 桌面客户端构建产物（源码在仓库，二进制走 GitHub Releases）---
+/dist/
+/build/
+/.venv-build/
+/.tmp/
+/data/
+/logs/
+/runtime.json
+/creds.json
+/assets/_check.png
+*.spec.bak

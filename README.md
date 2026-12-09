@@ -10,6 +10,17 @@
 
 <img align="right" width="190" alt="交流群二维码" src="assets/qq-group.jpg" />
 
+## Windows 桌面客户端（不想装环境的人用这个）
+
+在 [Releases](https://github.com/Roins-hub/dola-pool/releases/latest) 下载，双击即用，不需要装 Python：
+
+- **`dola-pool.exe`（便携版）**：单文件，双击自动解压到 `%LOCALAPPDATA%\dola-pool\app`，之后秒开。
+- **`dola-pool-setup.exe`（安装包）**：可选安装路径、桌面快捷方式、开始菜单、控制面板卸载，支持 `/S /DIR=...` 静默安装。
+
+详细步骤、目录结构、代理配置和常见问题见 [`README-便携版.md`](README-便携版.md)。默认账号 `admin` / `admin123`，首次登录后请立即修改。
+
+> 未做代码签名，首次运行会弹 SmartScreen，点「更多信息」→「仍要运行」。
+
 [dola.com](https://www.dola.com) 是字节 Seedance 视频模型的国际版，[豆包](https://www.doubao.com) 是国内版。dola-pool 把这两个站点的账号放进同一个号池，对外提供 **OpenAI 风格接口**，也兼容火山方舟（Ark）任务协议，可以直接接入 [new-api](https://github.com/QuantumNous/new-api) 等网关。
 
 - **号池调度**：自动选号、额度记账、风控冷却、失败换号、每日额度重置
