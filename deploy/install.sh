@@ -5,7 +5,7 @@
 #   sudo bash deploy/install.sh
 #
 # 用法二：直接一条命令（脚本会自己从 GitHub 拉代码）
-#   curl -fsSL https://github.com/Roins-hub/dola-pool/releases/latest/download/install.sh | sudo bash
+#   curl -fsSL https://github.com/jiuyou-7411/dola-pool/releases/latest/download/install.sh | sudo bash
 #
 # 带域名 + 自动 HTTPS（需要先把域名 A 记录解析到本机）：
 #   curl -fsSL .../install.sh | sudo DOLA_DOMAIN=video.example.com bash
@@ -31,7 +31,7 @@ DOLA_SERVICE="${DOLA_SERVICE:-dola-pool}"
 DOLA_DOMAIN="${DOLA_DOMAIN:-}"
 DOLA_EMAIL="${DOLA_EMAIL:-}"
 DOLA_VERSION="${DOLA_VERSION:-main}"
-DOLA_REPO="${DOLA_REPO:-https://github.com/Roins-hub/dola-pool.git}"
+DOLA_REPO="${DOLA_REPO:-https://github.com/jiuyou-7411/dola-pool.git}"
 DOLA_USER="${DOLA_USER:-${SUDO_USER:-root}}"
 DOLA_DISPLAY="${DOLA_DISPLAY:-99}"
 NODE_MIN_MAJOR=16
@@ -282,7 +282,7 @@ cat <<EOF
     升级版本   重新执行本脚本（数据保留）
 ------------------------------------------------------------------
   下一步：添加代理 → 添加账号 → 验证 → 测试生成
-  详细步骤见 USAGE.md：https://github.com/Roins-hub/dola-pool/blob/main/USAGE.md
+  详细步骤见 USAGE.md：https://github.com/jiuyou-7411/dola-pool/blob/main/USAGE.md
 ==================================================================
 EOF
 if [ -z "$DOLA_DOMAIN" ]; then

@@ -3,12 +3,10 @@
 <p align="center">Pool a set of dola.com / Doubao accounts and serve an OpenAI-compatible video generation and image API</p>
 <p align="center">
   🌐 <a href="README.md">中文</a> | <b>English</b>
-  &nbsp;·&nbsp; <a href="https://github.com/Roins-hub/dola-pool/releases/latest">Download</a>
+  &nbsp;·&nbsp; <a href="../../releases/latest">Download</a>
   &nbsp;·&nbsp; <a href="USAGE.md">User guide (Chinese)</a>
   &nbsp;·&nbsp; <a href="API.md">API reference (Chinese)</a>
 </p>
-
-<img align="right" width="190" alt="Community group QR code" src="https://github.com/user-attachments/assets/39207d3c-955f-49ec-adbc-8db471f23b79" />
 
 [dola.com](https://www.dola.com) is the international edition of ByteDance's Seedance video model; [Doubao](https://www.doubao.com) is the Chinese edition. dola-pool puts accounts from both sites into one pool and exposes an **OpenAI-style API**. It also speaks the Volcengine Ark task protocol, so gateways such as [new-api](https://github.com/QuantumNous/new-api) can use it directly.
 
@@ -20,11 +18,7 @@
 - **Handles dola's follow-up questions**: replies automatically when dola asks about aspect ratio, duration, or says the video was already generated, with an optional AI responder
 - **Upscaling by requested resolution**: 1080p / 2K / 4K
 
-**Community**: scan the QR code on the right to join the group.
-
 **New here?** Start with [`USAGE.md`](USAGE.md) (Chinese): it walks from zero to your first video and explains every button in the panel. Read [`COOKIE.md`](COOKIE.md) before adding accounts; it shows how to export account cookies.
-
-<br clear="right">
 
 ## Quick start
 
@@ -307,17 +301,6 @@ See [`ISOLATION.md`](ISOLATION.md) (Chinese) for the full steps.
 - **Cookie lifetime**: account cookies expire after about 60 days. Expired accounts are flagged automatically and need to be re-imported. **Do not log out in the browser** of an account you imported: logging out invalidates its cookie immediately.
 - **dola watermark**: the pool downloads the watermark-free version of the same video from dola's own response (`lr=unwatermarked`) and does not alter the frames. The third-party parsing service is off by default (`DOLA_PURE_REMOVE_WATERMARK=0`); see [`USAGE.md`](USAGE.md#7-去水印说明) for how it works and the risks.
 - **Credentials**: `accounts/`, `*.db`, `dola.env`, `cookies.txt` and `downloads/` are git-ignored. Never commit real credentials.
-
-## Support the project
-
-If dola-pool saved you time, you can buy the author a milk tea 🧋 by scanning one of the codes below. It's entirely optional and doesn't change anything about the project or support.
-
-<table>
-  <tr>
-    <td align="center"><img src="assets/sponsor-wechat.png" width="200" alt="WeChat Pay tip code"><br>WeChat Pay</td>
-    <td align="center"><img src="assets/sponsor-alipay.png" width="200" alt="Alipay QR code"><br>Alipay</td>
-  </tr>
-</table>
 
 ## License
 

@@ -8,8 +8,6 @@
   &nbsp;·&nbsp; <a href="API.md">接口文档</a>
 </p>
 
-<img align="right" width="190" alt="交流群二维码" src="assets/qq-group.jpg" />
-
 ## Windows 桌面客户端（不想装环境的人用这个）
 
 在 [Releases](../../releases/latest) 下载，双击即用，不需要装 Python：
@@ -31,11 +29,7 @@
 - **自动处理 dola 追问**：比例、时长、「已经生成过了」等追问自动回复，可选接入 AI 代答
 - **按请求分辨率自动超分**：1080p / 2K / 4K
 
-**交流群**：扫右侧二维码加群。
-
 **第一次用？** 先看 [`USAGE.md`](USAGE.md)：从零到出第一条视频，以及管理面板每个按钮的作用。加号前看 [`COOKIE.md`](COOKIE.md)，里面讲怎么导出账号 Cookie。
-
-<br clear="right">
 
 ## 快速开始
 
@@ -310,17 +304,6 @@ DOLA_MIN_SUBMIT_INTERVAL_SECONDS=15
 - **Cookie 有效期**：账号 Cookie 约 60 天过期，失效的号会被自动标记，需重新导入。导入号池的号**不要在浏览器里点退出登录**，退出后 Cookie 会立刻失效。
 - **dola 水印**：号池下载的是 dola 返回数据里同一条视频的无水印版本（`lr=unwatermarked`），不对画面做处理。第三方解析接口默认关闭（`DOLA_PURE_REMOVE_WATERMARK=0`），原理与风险见 [`USAGE.md`](USAGE.md#7-去水印说明)。
 - **凭据安全**：`accounts/`、`*.db`、`dola.env`、`cookies.txt`、`downloads/` 都已加入忽略列表，切勿提交真实凭据。
-
-## 赞赏支持
-
-觉得项目有用、帮到了你的话，可以扫码请作者喝杯奶茶 🧋。赞赏全凭自愿，不影响任何功能和交流群答疑。
-
-<table>
-  <tr>
-    <td align="center"><img src="assets/sponsor-wechat.png" width="200" alt="微信赞赏码"><br>微信</td>
-    <td align="center"><img src="assets/sponsor-alipay.png" width="200" alt="支付宝收款码"><br>支付宝</td>
-  </tr>
-</table>
 
 ## 许可协议
 
